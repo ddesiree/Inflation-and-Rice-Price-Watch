@@ -1,0 +1,1 @@
+This project is an interactive dashboard built using R Shiny that presents an overview of inflation trends and rice prices across the Philippines. It provides regional-level analysis and forecasting of inflation rates and rice prices for different rice classes, enabling data-driven insights into economic and commodity price patterns.
